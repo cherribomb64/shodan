@@ -1,5 +1,3 @@
-Personal Repo for Shodan exploration. Discovered and found queries, writeups, and tools written by me are stored here. :)
-
 ![tetoshodan](tetoshodan.png)
 
 ## Quick Start
