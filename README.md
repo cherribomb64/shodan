@@ -4,7 +4,7 @@
 
 | File | Purpose |
 |------|---------|
-| `queries.md` | Curated Shodan query library |
+| [queries.md](https://github.com/cherribomb64/shodan/blob/main/queries.md) | Curated Shodan query library |
 | `writeups/` | Writeups written by me |
 | `tools/` | Scripts & automation. |
 
