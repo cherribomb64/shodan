@@ -7,3 +7,6 @@ Personal Repo for Shodan exploration. Discovered and found queries, writeups, an
 | `queries.md` | Shodan query library |
 | `writeups/` | Writeups written by me |
 | `tools/` | Scripts and automation |
+
+education purposes.. blah blah blah.
+explore, mess around. dont be weird.
