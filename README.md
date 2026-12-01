@@ -4,9 +4,9 @@
 
 | File | Purpose |
 |------|---------|
-| `queries.md` | Shodan query library |
+| `queries.md` | Curated Shodan query library |
 | `writeups/` | Writeups written by me |
-| `tools/` | Scripts and automation |
+| `tools/` | Scripts & automation. |
 
 education purposes.. blah blah blah.
 explore, mess around. dont be weird.
