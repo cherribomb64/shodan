@@ -1,4 +1,4 @@
-# Hashes In Shodan
+# Hashes
 Hashes are **the** best tool for fingerprinting in shodan.
 
 ## Favicon
